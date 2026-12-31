@@ -271,7 +271,8 @@ Add your actual screenshots to the `screenshots/` directory and use the matching
 When the corresponding files are added, display them in this section, for example:
 
 ```markdown
-![Wisecow application running](screenshots/application-running.png)
+<img width="945" height="479" alt="Screenshot 2026-12-30 232521" src="https://github.com/user-attachments/assets/affd9397-ab98-43f7-b1db-c638ff442182" />
+
 ```
 
 ## 🔐 Security Notes
@@ -289,7 +290,7 @@ When the corresponding files are added, display them in this section, for exampl
 - GitHub: [sachin-rathod-tech](https://github.com/sachin-rathod-tech)
 - Project Repository: [Project_wisecow](https://github.com/sachin-rathod-tech/Project_wisecow)
 - Docker Hub: [rathodsr/wisecow](https://hub.docker.com/r/rathodsr/wisecow)
-- Linkedin: <a href="https://www.linkedin.com/in/sachin-rathod-4a3737239?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+<a href="https://www.linkedin.com/in/sachin-rathod-4a3737239?utm_source=share_via&utm_content=profile&utm_medium=member_android">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
