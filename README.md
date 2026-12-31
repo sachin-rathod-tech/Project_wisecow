@@ -256,18 +256,17 @@ A sample log can be used to test the script if a web server access log is not av
 
 ## 📸 Project Screenshots
 
-Add your actual screenshots to the `screenshots/` directory and use the matching filenames below. These image references are placeholders until the screenshots are copied into the repository.
-
-| Screenshot | Suggested file |
+| Screenshot | View |
 |---|---|
-| Wisecow application running in browser | `screenshots/application-running.png` |
-| Kubernetes Pods and Deployment | `screenshots/kubernetes-pods.png` |
-| Kubernetes Service and Ingress | `screenshots/service-ingress.png` |
-| HTTPS/TLS test result | `screenshots/https-test.png` |
-| GitHub Actions successful workflow | `screenshots/github-actions-success.png` |
-| System health script output | `screenshots/system-health.png` |
-| Log analyzer output | `screenshots/log-analyzer.png` |
-
+| Kubernetes Pod Status | [View Screenshot](Screenshorts.md#kubernets-pod-status) |
+| Docker Hub Image Push | [View Screenshot](Screenshorts.md#docker-hub-push-images) |
+| Image Pull Error Fix | [View Screenshot](Screenshorts.md#slove-images-pull-error) |
+| Wisecow Application Running | [View Screenshot](Screenshorts.md#wisecow-application-running) |
+| HTTPS / TLS Test | [View Screenshot](Screenshorts.md#https-tls-test-result) |
+| GitHub Actions Runner | [View Screenshot](Screenshorts.md#runner) |
+| Build Stage Failure | [View Screenshot](Screenshorts.md#build-stage-fail) |
+| Pipeline Troubleshooting | [View Screenshot](Screenshorts.md#slove-this-problem) |
+| Docker Hub Login Issue | [View Screenshot](Screenshorts.md#problem-is-docker-hub-login) |
 When the corresponding files are added, display them in this section, for example:
 
 <img width="945" height="479" alt="Screenshot 2026-12-30 232521" src="https://github.com/user-attachments/assets/affd9397-ab98-43f7-b1db-c638ff442182" />
