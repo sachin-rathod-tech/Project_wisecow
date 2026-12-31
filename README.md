@@ -100,7 +100,6 @@ Project_wisecow/
 │
 ├── Dockerfile                   # Docker image definition
 ├── wisecow.sh                   # Wisecow application startup script
-├── .gitignore                   # Excludes local and sensitive files
 └── README.md                    # Project documentation
 ```
 
