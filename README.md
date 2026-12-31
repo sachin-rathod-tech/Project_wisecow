@@ -270,10 +270,8 @@ Add your actual screenshots to the `screenshots/` directory and use the matching
 
 When the corresponding files are added, display them in this section, for example:
 
-```markdown
 <img width="945" height="479" alt="Screenshot 2026-12-30 232521" src="https://github.com/user-attachments/assets/affd9397-ab98-43f7-b1db-c638ff442182" />
 
-```
 
 ## 🔐 Security Notes
 
