@@ -98,7 +98,7 @@ This screenshot shows the troubleshooting work performed to resolve the pipeline
 - Checked the Docker Hub authentication configuration.
 - Updated the required credentials and re-tested the workflow.
 
-<img width="693" src="https://github.com/user-attachments/assets/d6f3dc06-3259-47c6-b520-3aa97b2847b1" />
+<img width="693" height="124" alt="Screenshot 2026-12-31 224956" src="https://github.com/user-attachments/assets/f83a9a1f-d00d-4023-a6b4-df63b0f05a95" />
 
 ---
 
