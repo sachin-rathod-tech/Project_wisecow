@@ -289,6 +289,10 @@ When the corresponding files are added, display them in this section, for exampl
 - GitHub: [sachin-rathod-tech](https://github.com/sachin-rathod-tech)
 - Project Repository: [Project_wisecow](https://github.com/sachin-rathod-tech/Project_wisecow)
 - Docker Hub: [rathodsr/wisecow](https://hub.docker.com/r/rathodsr/wisecow)
+- Linkedin: <a href="https://www.linkedin.com/in/sachin-rathod-4a3737239?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
 
 ---
 
